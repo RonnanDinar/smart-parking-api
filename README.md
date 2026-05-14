@@ -1,0 +1,1 @@
+[![CI Build](https://github.com/RonnanDinar/smart-parking-api/actions/workflows/ci-build.yaml/badge.svg)](https://github.com/RonnanDinar/smart-parking-api/actions/workflows/ci-build.yaml)
